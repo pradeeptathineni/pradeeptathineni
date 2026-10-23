@@ -229,7 +229,7 @@ self.INTERESTS = [
 | **Flow**     | _problem → candidates → evidence → decision → revisit_                                                                                                               |
 | **Maturity** | `Experimental` · [`v0.4.0`](https://github.com/pradeeptathineni/shoulda-used-that/releases/tag/v0.4.0) · TRL 4                                                       |
 | **Status**   | Deterministic CLI and [reviewed catalog](https://pradeeptathineni.github.io/shoulda-used-that/curation/) exist. Each reuse decision still needs contextual judgment. |
-| **Activity** | Updated 2026-09-20 · `Quiet`                                                                                                                                         |
+| **Activity** | Updated 2026-10-22 · `Recent`                                                                                                                                        |
 | **Tags**     | `oss` ; `prior-art` ; `python`                                                                                                                                       |
 
 </details>
@@ -270,7 +270,7 @@ self.INTERESTS = [
 | **Flow**     | _question → retained sources → investigation → qualified findings_ |
 | **Maturity** | `Experimental` · TRL 4 |
 | **Status**   | Native research sessions, claim-support methods and source-grounded perspectives work; model judgments remain fallible. |
-| **Activity** | Updated 2026-10-16 · `Recent` |
+| **Activity** | Updated 2026-10-22 · `Recent` |
 | **Tags**     | `research` ; `evidence` ; `javascript` |
 
 </details>
@@ -283,7 +283,7 @@ self.INTERESTS = [
 | **Flow**     | _research → reconcile → define → apply → reassess_                                              |
 | **Maturity** | `Experimental`                                                                                  |
 | **Status**   | Structured corpus and validation tooling exist. The guidance remains under research and review. |
-| **Activity** | Updated 2026-09-10 · `Quiet` |
+| **Activity** | Updated 2026-10-22 · `Recent` |
 | **Tags**     | `ai` ; `principles` ; `learning` ; `evidence`                                                   |
 
 </details>
@@ -295,8 +295,8 @@ self.INTERESTS = [
 | :----------- | :---------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Flow**     | _finding → assess → compare → retain → revisit_ |
 | **Maturity** | `Experimental` · [`v0.3.0`](https://github.com/pradeeptathineni/signals-ai/releases/tag/v0.3.0) · TRL 3                                               |
-| **Status**   | Library search, retained answers and cross-record questions work. The public Corpus remains available; the dependency advisory gate is unresolved. |
-| **Activity** | Updated 2026-10-16 · `Recent` |
+| **Status**   | Library search, saved-answer discussions and optional check suggestions work; the development-only Repomix advisory exception remains. |
+| **Activity** | Updated 2026-10-22 · `Recent` |
 | **Tags**     | `ai` ; `discovery` ; `evidence` ; `typescript` |
 
 </details>
@@ -307,9 +307,9 @@ self.INTERESTS = [
 |              |                                                                                                                           |
 | :----------- | :------------------------------------------------------------------------------------------------------------------------ |
 | **Flow**     | _candidate → bounded trial → record evidence → review → advisory decision_                                                |
-| **Maturity** | `Experimental` · TRL 2                                                                                                    |
-| **Status**   | Trial template, evidence meanings, and a Watchexec report on synthetic inputs exist. No runner; the host executes trials. |
-| **Activity** | Updated 2026-10-17 · `Recent` |
+| **Maturity** | `Experimental` · TRL 3                                                                                                    |
+| **Status**   | Frozen trial plans, sealed attempts and a Context consumer recipe work. The host executes trials; comparisons do not prove usefulness. |
+| **Activity** | Updated 2026-10-21 · `Recent` |
 | **Tags**     | `ai` ; `evaluation` ; `evidence` ; `methods`                                                                              |
 
 </details>
@@ -335,7 +335,7 @@ self.INTERESTS = [
 | **Flow**     | _task → select guidance → preview → apply → verify → undo_ |
 | **Maturity** | `Experimental` · [`v0.3.0`](https://github.com/pradeeptathineni/context-ai/releases/tag/v0.3.0) · TRL 4 |
 | **Status**   | Task-scoped guidance, provenance, private loadouts and reversible installation work; everyday usefulness remains under evaluation. |
-| **Activity** | Updated 2026-10-17 · `Recent` |
+| **Activity** | Updated 2026-10-22 · `Recent` |
 | **Tags**     | `ai` ; `context-engineering` ; `devtools` |
 
 </details>
@@ -361,7 +361,7 @@ self.INTERESTS = [
 | **Flow**     | _inspect → plan → create or evolve → review → verify_                                                          |
 | **Maturity** | `Experimental` · [`0.9.0`](https://github.com/pradeeptathineni/blueprint-ai/releases/tag/0.9.0) · TRL 3        |
 | **Status**   | Working CLI for project creation, inspection, review, and evolution. Optional model reasoning remains bounded. |
-| **Activity** | Updated 2026-10-03 · `Recent` |
+| **Activity** | Updated 2026-10-22 · `Recent` |
 | **Tags**     | `devtools` ; `python` ; `engineering`                                                                          |
 
 </details>
