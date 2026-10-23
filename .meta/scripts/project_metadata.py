@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Read GitHub release and commit facts without rewriting the profile.
+"""Read GitHub release and commit facts; optionally reconcile activity rows.
 
 Requires an authenticated `gh` CLI. Public repositories come from README links.
 Private repositories are queried only when explicitly supplied with
 --include-private OWNER/REPO; their URLs are omitted from the output.
-Maturity describes publication, not quality. Activity describes commit recency,
+--write updates only linked project Activity rows and the facts-check date, and
+refuses incomplete collections. Maturity describes publication, not quality.
+Activity describes commit recency,
 not maintenance intent. Human judgment still owns project goals and status.
 """
 
@@ -69,12 +71,40 @@ def collect(repository, as_of, recent_days, private_allowed):
         return {"repository": repository, "error": type(error).__name__}
 
 
+def reconcile(text, facts, as_of):
+    """Change only linked project Activity cells and the check date."""
+    by_repository = {row["repository"].lower(): row for row in facts}
+    changed = 0
+
+    def project(match):
+        nonlocal changed
+        block = match.group()
+        link = re.search(r"https://github\.com/([\w.-]+/[\w.-]+)", block.split("</summary>", 1)[0])
+        row = by_repository.get(link.group(1).lower()) if link else None
+        if not row or not row.get("updated") or "error" in row:
+            return block
+        value = f" Updated {row['updated']} · `{row['activity']}` "
+        replacement, count = re.subn(
+            r"(\| \*\*Activity\*\*\s*\|)([^\n]*?)(\|[ \t]*)(?=\n|$)",
+            lambda cell: cell.group(1) + value.ljust(len(cell.group(2))) + cell.group(3), block,
+        )
+        changed += count
+        return replacement
+
+    result = re.sub(r"<details>\n<summary>(?=[^\n]*https://github\.com/)[^\n]*</summary>.*?</details>", project, text, flags=re.S)
+    result = re.sub(r"(?:Public r|R)elease and activity facts last checked on \d{4}-\d{2}-\d{2}\.",
+                    f"Release and activity facts last checked on {as_of.isoformat()}.", result)
+    return result, changed
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--as-of", type=date.fromisoformat,
                         default=datetime.now(ZoneInfo("America/New_York")).date())
-    parser.add_argument("--recent-days", type=int, default=90)
+    parser.add_argument("--recent-days", type=int, default=30)
     parser.add_argument("--include-private", action="append", default=[], metavar="OWNER/REPO")
+    parser.add_argument("--write", action="store_true",
+                        help="Reconcile only linked project Activity rows and the check date")
     args = parser.parse_args()
     if args.recent_days < 0:
         parser.error("--recent-days must be nonnegative")
@@ -89,9 +119,17 @@ def main():
             lambda r: collect(r, args.as_of, args.recent_days, args.include_private),
             repositories,
         ))
+    incomplete = any("error" in result or "redirects_to" in result for result in results)
+    cells = 0
+    if args.write:
+        if incomplete:
+            print("README unchanged: resolve incomplete repository facts first.", file=sys.stderr)
+        else:
+            reconciled, cells = reconcile(readme.read_text(), results, args.as_of)
+            readme.write_text(reconciled)
     print(json.dumps({"as_of": args.as_of.isoformat(), "recent_days": args.recent_days,
-                      "projects": results}, indent=2))
-    return int(any("error" in result for result in results))
+                      "activity_cells_reconciled": cells, "projects": results}, indent=2))
+    return int(incomplete)
 
 
 if __name__ == "__main__":
