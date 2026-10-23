@@ -148,19 +148,19 @@ self.INTERESTS = [
   | **Flow** | The intended path from input → outcome. |
   | **Maturity** | · `Idea`: concept only; `Experimental`: evolving implementation, including pre-`v1.0.0` releases.<br/>· Keep a verified pre-v1 version beside `Experimental`; use a verified `v1.0.0`+ release version on its own.<br/>· For study, practice, and reference collections, `Idea` means planned content and `Experimental` means material exists, without a software-readiness or credential claim.<br/>· Intended shared products append ` · TRL N` independently; collections have no TRL. |
   | **Status** | What exists and works today. |
-  | **Activity** | · Updated: last default-branch commit date.<br/>· `Recent` means within 90 days of the check date, otherwise `Quiet`.<br/>· Proposed projects show planning status instead. |
+  | **Activity** | · Updated: last default-branch commit date.<br/>· `Recent` means within 30 days of the check date, otherwise `Quiet`.<br/>· Proposed projects show planning status instead. |
   | **Tags** | Technologies and areas of focus. |
 
 `#` **Software TRL** — `2` concept formulated · `3` critical-function proof of concept · `4` integrated and validated in a controlled setting · `5` end-to-end validation in a relevant setting.\
 `#` `Idea` often corresponds to TRL 1–2 and `Experimental` to TRL 3–5; these are not conversion rules, and a release version does not establish a level.\
 `#` Adapted from [Wikipedia](https://en.wikipedia.org/wiki/Technology_readiness_level) and [NASA ESTO's software TRLs](https://esto.nasa.gov/trl/). It rates technical readiness, not usefulness or demand, and is not a certification.\
-`#` Public release and activity facts last checked on 2026-10-14.
+`#` Release and activity facts last checked on 2026-10-22.
 
 </details>
 
 <p></p>
 
-<!-- Refresh public release/activity facts: python3 .meta/scripts/project_metadata.py -->
+<!-- Refresh facts: python3 .meta/scripts/project_metadata.py; use --include-private OWNER/REPO for each private project and --write to reconcile activity rows. -->
 
 <details>
 <summary>self.projects.group(<strong>"<ins>Cloud and DevOps Engineering</ins>"</strong>)</summary>
@@ -177,7 +177,7 @@ self.INTERESTS = [
 | **Flow**     | _requirements → Terraform plan → deploy → verify → tear down_                                     |
 | **Maturity** | `Experimental`                                                                                         |
 | **Status**   | Modular infrastructure, CI, and deployment checks exist. This is still a challenge-scale project. |
-| **Activity** | Updated 2026-09-12 · `Recent`                                                                     |
+| **Activity** | Updated 2026-09-12 · `Quiet`                                                                      |
 | **Tags**     | `aws` ; `terraform` ; `devops`                                                                    |
 
 </details>
@@ -216,7 +216,7 @@ self.INTERESTS = [
 | **Flow**     | _select profile → verify identity → check policy → run AWS CLI_                            |
 | **Maturity** | `Experimental` · TRL 3                                                                     |
 | **Status**   | Working Go wrapper around AWS CLI v2. Account checks and guarded commands are implemented. |
-| **Activity** | Updated 2026-09-13 · `Recent`                                                              |
+| **Activity** | Updated 2026-09-13 · `Quiet`                                                               |
 | **Tags**     | `aws` ; `cli` ; `go` ; `automation`                                                        |
 
 </details>
@@ -229,7 +229,7 @@ self.INTERESTS = [
 | **Flow**     | _problem → candidates → evidence → decision → revisit_                                                                                                               |
 | **Maturity** | `Experimental` · [`v0.4.0`](https://github.com/pradeeptathineni/shoulda-used-that/releases/tag/v0.4.0) · TRL 4                                                       |
 | **Status**   | Deterministic CLI and [reviewed catalog](https://pradeeptathineni.github.io/shoulda-used-that/curation/) exist. Each reuse decision still needs contextual judgment. |
-| **Activity** | Updated 2026-09-20 · `Recent`                                                                                                                                        |
+| **Activity** | Updated 2026-09-20 · `Quiet`                                                                                                                                         |
 | **Tags**     | `oss` ; `prior-art` ; `python`                                                                                                                                       |
 
 </details>
@@ -263,15 +263,15 @@ self.INTERESTS = [
 <dl><dd>
 
 <details>
-<summary><strong>Research AI</strong> — Use research methods to drive exploration, learning, and awareness of what exists.</summary>
+<summary><a href="https://github.com/pradeeptathineni/research-ai"><strong>Research AI</strong></a> — Investigate questions through bounded, source-grounded methods.</summary>
 
 |              |                                                                  |
 | :----------- | :--------------------------------------------------------------- |
-| **Flow**     | _question → research → explore → document_                       |
-| **Maturity** | `Experimental` · Private                                         |
-| **Status**   | A working private planning workspace. No standalone application. |
-| **Activity** | Updated 2026-10-11 · `Recent`                                    |
-| **Tags**     | `planning` ; `research` ; `knowledge`                            |
+| **Flow**     | _question → retained sources → investigation → qualified findings_ |
+| **Maturity** | `Experimental` · TRL 4 |
+| **Status**   | Native research sessions, claim-support methods and source-grounded perspectives work; model judgments remain fallible. |
+| **Activity** | Updated 2026-10-16 · `Recent` |
+| **Tags**     | `research` ; `evidence` ; `javascript` |
 
 </details>
 
@@ -283,21 +283,21 @@ self.INTERESTS = [
 | **Flow**     | _research → reconcile → define → apply → reassess_                                              |
 | **Maturity** | `Experimental`                                                                                  |
 | **Status**   | Structured corpus and validation tooling exist. The guidance remains under research and review. |
-| **Activity** | Updated 2026-09-10 · `Recent`                                                                   |
+| **Activity** | Updated 2026-09-10 · `Quiet` |
 | **Tags**     | `ai` ; `principles` ; `learning` ; `evidence`                                                   |
 
 </details>
 
 <details>
-<summary><a href="https://github.com/pradeeptathineni/signals-ai"><strong>Signals AI</strong></a> — Define, rank, and follow research to drive options, decisions, and currentness.</summary>
+<summary><a href="https://github.com/pradeeptathineni/signals-ai"><strong>Signals AI</strong></a> — Discover, assess and revisit research for the decisions it serves.</summary>
 
 |              |                                                                                                                                                       |
 | :----------- | :---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Flow**     | _finding → assess → compare → retain → revisit_                                                                                           |
+| **Flow**     | _finding → assess → compare → retain → revisit_ |
 | **Maturity** | `Experimental` · [`v0.3.0`](https://github.com/pradeeptathineni/signals-ai/releases/tag/v0.3.0) · TRL 3                                               |
-| **Status**   | Research workspace and [public Corpus](https://pradeeptathineni.github.io/signals-ai/) exist. This is still well short of the discovery value I want. |
-| **Activity** | Updated 2026-10-14 · `Recent`                                                                                                                         |
-| **Tags**     | `ai` ; `evidence` ; `discovery` ; `typescript`                                                                                                        |
+| **Status**   | Library search, retained answers and cross-record questions work. The public Corpus remains available; the dependency advisory gate is unresolved. |
+| **Activity** | Updated 2026-10-16 · `Recent` |
+| **Tags**     | `ai` ; `discovery` ; `evidence` ; `typescript` |
 
 </details>
 
@@ -309,34 +309,47 @@ self.INTERESTS = [
 | **Flow**     | _candidate → bounded trial → record evidence → review → advisory decision_                                                |
 | **Maturity** | `Experimental` · TRL 2                                                                                                    |
 | **Status**   | Trial template, evidence meanings, and a Watchexec report on synthetic inputs exist. No runner; the host executes trials. |
-| **Activity** | Updated 2026-10-14 · `Recent`                                                                                             |
+| **Activity** | Updated 2026-10-17 · `Recent` |
 | **Tags**     | `ai` ; `evaluation` ; `evidence` ; `methods`                                                                              |
 
 </details>
 
 <details>
-<summary><a href="https://github.com/pradeeptathineni/context-ai"><strong>Context AI</strong></a> — Equip AI-assisted projects with reusable engineering guidance.</summary>
+<summary>🔒 <a href="https://github.com/pradeeptathineni/custom-ai"><strong>Custom AI</strong></a> — Keep personal preferences and writing examples under my control.</summary>
 
-|              |                                                                                                         |
-| :----------- | :------------------------------------------------------------------------------------------------------ |
-| **Flow**     | _need → select guidance → plan adoption → apply → verify → refine_                                      |
-| **Maturity** | `Experimental` · [`v0.3.0`](https://github.com/pradeeptathineni/context-ai/releases/tag/v0.3.0) · TRL 4 |
-| **Status**   | Guidance selection, installation, and undo work. Broader everyday usefulness remains under evaluation.  |
-| **Activity** | Updated 2026-10-14 · `Recent`                                                                           |
-| **Tags**     | `ai` ; `context-engineering` ; `devtools`                                                               |
+|              |                                                                  |
+| :----------- | :--------------------------------------------------------------- |
+| **Flow**     | _permissioned examples → task context → revision → preference decision_ |
+| **Maturity** | `Experimental` · Private · TRL 4 |
+| **Status**   | Private writing kits, revision feedback, explicit preference decisions and undo work. Selection is lexical; claim checks are heuristic. |
+| **Activity** | Updated 2026-10-22 · `Recent` |
+| **Tags**     | `writing` ; `preferences` ; `python` |
 
 </details>
 
 <details>
-<summary><strong>Planning AI</strong> — Expatiate project intent, structure, goals, use cases, etc to great extent.</summary>
+<summary><a href="https://github.com/pradeeptathineni/context-ai"><strong>Context AI</strong></a> — Supply relevant engineering guidance for the task at hand.</summary>
+
+|              |                                                                                                         |
+| :----------- | :------------------------------------------------------------------------------------------------------ |
+| **Flow**     | _task → select guidance → preview → apply → verify → undo_ |
+| **Maturity** | `Experimental` · [`v0.3.0`](https://github.com/pradeeptathineni/context-ai/releases/tag/v0.3.0) · TRL 4 |
+| **Status**   | Task-scoped guidance, provenance, private loadouts and reversible installation work; everyday usefulness remains under evaluation. |
+| **Activity** | Updated 2026-10-17 · `Recent` |
+| **Tags**     | `ai` ; `context-engineering` ; `devtools` |
+
+</details>
+
+<details>
+<summary>🔒 <a href="https://github.com/pradeeptathineni/planning-ai"><strong>Planning AI</strong></a> — Turn intent and evidence into editable, checkable work.</summary>
 
 |              |                                                                  |
 | :----------- | :--------------------------------------------------------------- |
-| **Flow**     | _idea → knowledge → decide → document_                           |
-| **Maturity** | `Experimental` · Private · TRL 3                                 |
-| **Status**   | A working private planning workspace. No standalone application. |
-| **Activity** | Updated 2026-10-11 · `Recent`                                    |
-| **Tags**     | `planning` ; `research` ; `knowledge`                            |
+| **Flow**     | _evidence → goal → recipe or tasks → preview → approve_ |
+| **Maturity** | `Experimental` · Private · TRL 4 |
+| **Status**   | Evidence-linked plans, typed recipes and ordered tasks feed reviewed Maestro execution. |
+| **Activity** | Updated 2026-10-22 · `Recent` |
+| **Tags**     | `planning` ; `evidence` ; `python` |
 
 </details>
 
@@ -348,47 +361,47 @@ self.INTERESTS = [
 | **Flow**     | _inspect → plan → create or evolve → review → verify_                                                          |
 | **Maturity** | `Experimental` · [`0.9.0`](https://github.com/pradeeptathineni/blueprint-ai/releases/tag/0.9.0) · TRL 3        |
 | **Status**   | Working CLI for project creation, inspection, review, and evolution. Optional model reasoning remains bounded. |
-| **Activity** | Updated 2026-10-03 · `Recent`                                                                                  |
+| **Activity** | Updated 2026-10-03 · `Recent` |
 | **Tags**     | `devtools` ; `python` ; `engineering`                                                                          |
 
 </details>
 
 <details>
-<summary><strong>Intentional AI</strong> — Schedule autonomous project development within deliberate timing and scope.</summary>
+<summary>🔒 <a href="https://github.com/pradeeptathineni/intentional-ai"><strong>Intentional AI</strong></a> — Schedule deliberate local work and retain its state.</summary>
 
 |              |                                                                                                    |
 | :----------- | :------------------------------------------------------------------------------------------------- |
 | **Flow**     | _approved intent → schedule → bounded work → verify → retain state_                                |
 | **Maturity** | `Experimental` · Private · TRL 2                                                                   |
 | **Status**   | Private scheduling and Git-control experiments exist. A wider orchestration role remains proposed. |
-| **Activity** | Updated 2026-09-13 · `Recent`                                                                      |
+| **Activity** | Updated 2026-09-13 · `Quiet` |
 | **Tags**     | `automation` ; `scheduling` ; `python`                                                             |
 
 </details>
 
 <details>
-<summary><strong>Maestro AI</strong> — Coordinate multi-agent project development from planning through review and integration.</summary>
+<summary>🔒 <a href="https://github.com/pradeeptathineni/maestro-ai"><strong>Maestro AI</strong></a> — Execute approved work with checks and a reviewable handoff.</summary>
 
 |              |                                                                                    |
 | :----------- | :--------------------------------------------------------------------------------- |
-| **Flow**     | _goal → plan → delegate → review → integrate → observe_                            |
-| **Maturity** | `Idea` · TRL 1                                                                     |
-| **Status**   | Proposed orchestration layer, intended to incorporate Intentional AI’s scheduling. |
-| **Activity** | Planning only. No standalone implementation.                                       |
-| **Tags**     | `ai` ; `orchestration` ; `project-evolution`                                       |
+| **Flow**     | _approved task → isolated checkout → execute → check → review_ |
+| **Maturity** | `Experimental` · [`v0.1.0-alpha.1`](https://github.com/pradeeptathineni/maestro-ai/tree/v0.1.0-alpha.1) · Private · TRL 4 |
+| **Status**   | Local task series, scoped commits, managed-run attention and identity-bound cancellation retain reviewable work. |
+| **Activity** | Updated 2026-10-22 · `Recent` |
+| **Tags**     | `ai` ; `orchestration` ; `python` |
 
 </details>
 
 <details>
-<summary><strong>Deep AI</strong> — Unify all end-to-end AI engineering semantics into a central GUI.</summary>
+<summary>🔒 <a href="https://github.com/pradeeptathineni/deep-ai"><strong>Deep AI</strong></a> — Bring research, planning, writing and execution into one desktop workspace.</summary>
 
 |              |                                                                                        |
 | :----------- | :------------------------------------------------------------------------------------- |
-| **Flow**     | _understand → discover → weigh options → choose → build → learn_                       |
-| **Maturity** | `Idea` · TRL 2                                                                         |
-| **Status**   | Idea only. No unified UI or deployed integration. Signals is the nearer-term priority. |
-| **Activity** | Planning only. No standalone implementation.                                           |
-| **Tags**     | `ai` ; `discovery` ; `decision-support`                                                |
+| **Flow**     | _research → compare → plan → build → review_ |
+| **Maturity** | `Experimental` · [`v0.1.0-alpha.1`](https://github.com/pradeeptathineni/deep-ai/tree/v0.1.0-alpha.1) · Private · TRL 4 |
+| **Status**   | A working local UI connects sibling-owned capabilities, retained evidence, writing feedback and managed execution. |
+| **Activity** | Updated 2026-10-22 · `Recent` |
+| **Tags**     | `ai` ; `desktop` ; `react` ; `typescript` |
 
 </details>
 
@@ -493,7 +506,7 @@ self.INTERESTS = [
 | **Flow**     | _learn → build → ship_                                                                                                                  |
 | **Maturity** | `Experimental`                                                                                                                          |
 | **Status**   | Fork of [rohitg00's curriculum](https://github.com/rohitg00/ai-engineering-from-scratch). Lessons and code are upstream work, not mine. |
-| **Activity** | Updated 2026-09-07 · `Recent`                                                                                                           |
+| **Activity** | Updated 2026-09-07 · `Quiet`                                                                                                            |
 | **Tags**     | `ai` ; `curriculum` ; `fork`                                                                                                            |
 
 </details>
