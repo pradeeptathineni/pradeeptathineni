@@ -51,7 +51,7 @@ self.SECTIONS = [ self.identity, self.values, self.projects, self.tech_stack, se
 # All thereafter is automation.
 ```
 
-`self.WHAT` = "I have 8+ years of professional experience in automation, application development, cloud, DevOps, and security, and nearly two decades of exploring technology."
+`self.WHAT` = "I have 8+ years of professional experience in automation, application development, cloud, DevOps, AI, and security, and nearly two decades of exploring technology."
 
 `self.WHY` = "I build technology to make people's work and lives easier."
 
