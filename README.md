@@ -511,19 +511,6 @@ self.INTERESTS = [
 
 </details>
 
-<details data-repo="pradeeptathineni/ai-engineering-from-scratch">
-<summary><a href="https://github.com/pradeeptathineni/ai-engineering-from-scratch"><strong>AI Engineering from Scratch</strong></a> — My fork of an open AI engineering curriculum, kept for study.</summary>
-
-|              |                                                                                                                                         |
-| :----------- | :-------------------------------------------------------------------------------------------------------------------------------------- |
-| **Flow**     | _learn → build → ship_                                                                                                                  |
-| **Maturity** | `Experimental`                                                                                                                          |
-| **Status**   | Fork of [rohitg00's curriculum](https://github.com/rohitg00/ai-engineering-from-scratch). Lessons and code are upstream work, not mine. |
-| **Activity** | Updated 2026-09-07 · `Quiet`                                                                                                            |
-| **Tags**     | `ai` ; `curriculum` ; `fork`                                                                                                            |
-
-</details>
-
 </dd></dl>
 
 </details>
