@@ -216,7 +216,7 @@ self.INTERESTS = [
 | **Flow**     | _select profile → verify identity → check policy → run AWS CLI_                            |
 | **Maturity** | `Experimental` · TRL 3                                                                     |
 | **Status**   | Working Go wrapper around AWS CLI v2. Account checks and guarded commands are implemented. |
-| **Activity** | Updated 2026-09-13 · `Quiet`                                                               |
+| **Activity** | Updated 2026-12-18 · `Recent`                                                              |
 | **Tags**     | `aws` ; `cli` ; `go` ; `automation`                                                        |
 
 </details>
@@ -229,7 +229,7 @@ self.INTERESTS = [
 | **Flow**     | _problem → candidates → evidence → decision → revisit_                                                                                                               |
 | **Maturity** | `Experimental` · [`v0.4.0`](https://github.com/pradeeptathineni/shoulda-used-that/releases/tag/v0.4.0) · TRL 4                                                       |
 | **Status**   | Deterministic CLI and [reviewed catalog](https://pradeeptathineni.github.io/shoulda-used-that/curation/) exist. Each reuse decision still needs contextual judgment. |
-| **Activity** | Updated 2026-10-22 · `Recent`                                                                                                                                        |
+| **Activity** | Updated 2026-10-22 · `Quiet`                                                                                                                                         |
 | **Tags**     | `oss` ; `prior-art` ; `python`                                                                                                                                       |
 
 </details>
@@ -270,7 +270,7 @@ self.INTERESTS = [
 | **Flow**     | _question → retained sources → investigation → qualified findings_ |
 | **Maturity** | `Experimental` · TRL 4 |
 | **Status**   | Native research sessions can examine support for claims and explore perspectives from sources. Model judgments remain fallible. |
-| **Activity** | Updated 2026-11-03 · `Recent` |
+| **Activity** | Updated 2026-11-03 · `Quiet`  |
 | **Tags**     | `research` ; `evidence` ; `javascript` |
 
 </details>
@@ -283,7 +283,7 @@ self.INTERESTS = [
 | **Flow**     | _research → reconcile → define → apply → reassess_                                              |
 | **Maturity** | `Experimental`                                                                                  |
 | **Status**   | Structured corpus and validation tooling exist. The guidance remains under research and review. |
-| **Activity** | Updated 2026-11-03 · `Recent` |
+| **Activity** | Updated 2026-12-09 · `Recent` |
 | **Tags**     | `ai` ; `principles` ; `learning` ; `evidence`                                                   |
 
 </details>
@@ -296,7 +296,7 @@ self.INTERESTS = [
 | **Flow**     | _finding → assess → compare → retain → revisit_ |
 | **Maturity** | `Experimental` · [`v0.3.0`](https://github.com/pradeeptathineni/signals-ai/releases/tag/v0.3.0) · TRL 3                                               |
 | **Status**   | Library search, discussions over saved answers and optional check suggestions work. |
-| **Activity** | Updated 2026-10-24 · `Recent` |
+| **Activity** | Updated 2026-10-24 · `Quiet`  |
 | **Tags**     | `ai` ; `discovery` ; `evidence` ; `typescript` |
 
 </details>
@@ -309,7 +309,7 @@ self.INTERESTS = [
 | **Flow**     | _candidate → bounded trial → record evidence → review → advisory decision_                                                |
 | **Maturity** | `Experimental` · TRL 3                                                                                                    |
 | **Status**   | Trial plans can be frozen and attempts sealed, with a working recipe for testing Context. The host runs trials; comparisons alone do not prove usefulness. |
-| **Activity** | Updated 2026-11-03 · `Recent` |
+| **Activity** | Updated 2026-11-03 · `Quiet`  |
 | **Tags**     | `ai` ; `evaluation` ; `evidence` ; `methods`                                                                              |
 
 </details>
@@ -322,7 +322,7 @@ self.INTERESTS = [
 | **Flow**     | _permissioned examples → task context → revision → preference decision_ |
 | **Maturity** | `Experimental` · Private · TRL 4 |
 | **Status**   | Private writing kits support revision feedback, explicit preference decisions and undo. Example selection matches words and tags; claim checks use heuristics. |
-| **Activity** | Updated 2026-11-09 · `Recent` |
+| **Activity** | Updated 2026-11-18 · `Quiet`  |
 | **Tags**     | `writing` ; `preferences` ; `python` |
 
 </details>
@@ -335,7 +335,7 @@ self.INTERESTS = [
 | **Flow**     | _task → select guidance → preview → apply → verify → undo_ |
 | **Maturity** | `Experimental` · [`v0.3.0`](https://github.com/pradeeptathineni/context-ai/releases/tag/v0.3.0) · TRL 4 |
 | **Status**   | Task-scoped guidance, provenance, private loadouts and reversible installation work; everyday usefulness remains under evaluation. |
-| **Activity** | Updated 2026-11-03 · `Recent` |
+| **Activity** | Updated 2026-11-03 · `Quiet`  |
 | **Tags**     | `ai` ; `context-engineering` ; `devtools` |
 
 </details>
@@ -348,7 +348,7 @@ self.INTERESTS = [
 | **Flow**     | _evidence → goal → recipe or tasks → preview → approve_ |
 | **Maturity** | `Experimental` · Private · TRL 4 |
 | **Status**   | Evidence-linked plans, typed recipes and ordered tasks feed reviewed Maestro execution. |
-| **Activity** | Updated 2026-11-04 · `Recent` |
+| **Activity** | Updated 2026-11-04 · `Quiet`  |
 | **Tags**     | `planning` ; `evidence` ; `python` |
 
 </details>
@@ -361,7 +361,7 @@ self.INTERESTS = [
 | **Flow**     | _inspect → plan → create or evolve → review → verify_                                                          |
 | **Maturity** | `Experimental` · [`0.9.0`](https://github.com/pradeeptathineni/blueprint-ai/releases/tag/0.9.0) · TRL 3        |
 | **Status**   | Working CLI for project creation, inspection, review, and evolution. Optional model reasoning remains bounded. |
-| **Activity** | Updated 2026-11-03 · `Recent` |
+| **Activity** | Updated 2026-11-03 · `Quiet`  |
 | **Tags**     | `devtools` ; `python` ; `engineering`                                                                          |
 
 </details>
@@ -374,7 +374,7 @@ self.INTERESTS = [
 | **Flow**     | _approved intent → schedule → bounded work → verify → retain state_                                |
 | **Maturity** | `Experimental` · Private · TRL 2                                                                   |
 | **Status**   | Private scheduling and Git-control experiments exist. A wider orchestration role remains proposed. |
-| **Activity** | Updated 2026-11-03 · `Recent` |
+| **Activity** | Updated 2026-11-03 · `Quiet`  |
 | **Tags**     | `automation` ; `scheduling` ; `python`                                                             |
 
 </details>
@@ -387,7 +387,7 @@ self.INTERESTS = [
 | **Flow**     | _approved task → isolated checkout → execute → check → review_ |
 | **Maturity** | `Experimental` · `v0.1.0-alpha.1` · Private · TRL 4 |
 | **Status**   | Local task series retain work and scoped commits for review. Run controls flag work needing attention and bind cancellation to its run identity. |
-| **Activity** | Updated 2026-11-03 · `Recent` |
+| **Activity** | Updated 2026-11-03 · `Quiet`  |
 | **Tags**     | `ai` ; `orchestration` ; `python` |
 
 </details>
@@ -400,7 +400,7 @@ self.INTERESTS = [
 | **Flow**     | _explicit sources → normalize → inspect sessions → compare usage and costs_ |
 | **Maturity** | `Experimental` · Alpha · TRL 3 |
 | **Status**   | Local web and terminal views show session hierarchy, filtered usage, qualified costs, period comparisons and categorized tools. Explicit multi-file inputs report read health and retain history on failure. Codex allowance and pace views preserve evidence age. Cloud adapters and budget alerts remain planned. |
-| **Activity** | Updated 2026-11-04 · `Recent` |
+| **Activity** | Updated 2026-11-04 · `Quiet`  |
 | **Tags**     | `ai` ; `monitoring` ; `observability` ; `python` ; `sqlite` |
 
 </details>
@@ -413,7 +413,7 @@ self.INTERESTS = [
 | **Flow**     | _research → compare → plan → build → review_ |
 | **Maturity** | `Experimental` · `v0.1.0-alpha.1` · Private · TRL 4 |
 | **Status**   | A working local UI connects the other projects' capabilities, including retained evidence, writing feedback and managed execution. |
-| **Activity** | Updated 2026-11-03 · `Recent` |
+| **Activity** | Updated 2026-11-03 · `Quiet`  |
 | **Tags**     | `ai` ; `desktop` ; `react` ; `typescript` |
 
 </details>
@@ -441,7 +441,7 @@ self.INTERESTS = [
 | **Flow**     | _problem → investigate → build or explain → reflect → catalog_                                                               |
 | **Maturity** | `Experimental`                                                                                                               |
 | **Status**   | [Published catalog](https://pradeeptathineni.github.io/labs/) separates actual practice from exercises still waiting for me. |
-| **Activity** | Updated 2026-10-12 · `Recent`                                                                                                |
+| **Activity** | Updated 2026-12-13 · `Recent`                                                                                                |
 | **Tags**     | `practice` ; `code` ; `study` ; `writing`                                                                                    |
 
 </details>
@@ -493,7 +493,7 @@ self.INTERESTS = [
 | **Flow**     | _business problem → explore data → model → evaluate → recommend_                                                 |
 | **Maturity** | `Experimental`                                                                                                   |
 | **Status**   | Course projects run from Python analysis to agents. Some include my notebooks; the program is still in progress. |
-| **Activity** | Updated 2026-10-12 · `Recent`                                                                                    |
+| **Activity** | Updated 2026-10-12 · `Quiet`                                                                                     |
 | **Tags**     | `ml` ; `generative-ai` ; `python` ; `coursework`                                                                 |
 
 </details>
@@ -506,7 +506,7 @@ self.INTERESTS = [
 | **Flow**     | _assignment → build → evaluate → document_                            |
 | **Maturity** | `Idea`                                                                |
 | **Status**   | The program is planned and my cohort is unconfirmed. No projects yet. |
-| **Activity** | Updated 2026-10-12 · `Recent`                                         |
+| **Activity** | Updated 2026-10-12 · `Quiet`                                          |
 | **Tags**     | `ai` ; `agents` ; `coursework`                                        |
 
 </details>
